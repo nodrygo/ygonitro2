@@ -1,0 +1,5 @@
+sudo systemctl start  nginx
+cd /media/ygo/Site_1/PROD/ygonitro2
+make run_dev
+#  sudo geany  /etc/nginx/sites-enabled/default
+#  less ~/Site1/PROD/ygonitro2/Log
